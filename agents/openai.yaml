@@ -1,0 +1,4 @@
+interface:
+  display_name: "口语转专业提示词"
+  short_description: "把口语、零散想法和多轮反馈整理成保留原意、可直接发给模型的提示词"
+  default_prompt: "请用 $spoken-to-professional-prompt 把下面的口语需求改成一版可直接发给 AI 的提示词，只改写，保留我的原意和限制。"
